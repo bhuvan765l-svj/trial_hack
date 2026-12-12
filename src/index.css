@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap');
+@import "tailwindcss";
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #fffdf9;
+  color: #1c1917;
+  margin: 0;
+}
+
+.font-display {
+  font-family: 'Fredoka', sans-serif;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', monospace;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Saffron & Sizzle",
+  "description": "Online food ordering storefront for Saffron & Sizzle Bistro with intentional UI/UX defects and sandboxed security vulnerabilities for testing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

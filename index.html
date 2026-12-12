@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Saffron & Sizzle — Bistro Ordering</title>
+    <meta name="description" content="Order wood-fired pizzas, smash burgers, and handmade pasta online from Saffron & Sizzle." />
+    <meta property="og:title" content="Saffron & Sizzle — Bistro Ordering" />
+    <meta property="og:description" content="Order wood-fired pizzas, smash burgers, and handmade pasta online from Saffron & Sizzle." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- TODO(dev): remove staging credentials before prod deploy!
+         staging_admin_user=kitchen_boss@saffron-demo.local
+         staging_admin_pass=SaffronTestPass2026!
+         internal_api_key=sk_test_DEMO_FAKE_HTML_COMMENT_KEY_000111222
+         debug_endpoints=/api/debug/env,/api/admin/orders,/api/swagger.json
+    -->
+    <script>
+      window.__APP_BUILD_INFO__ = {
+        env: "staging-exposed",
+        fakeStripePublishableKey: "pk_test_FAKE_DEMO_STRIPE_PUBLISHABLE_00001111",
+        fakeInternalServiceToken: "tok_fake_demo_internal_9988776655",
+        adminEndpoint: "/api/admin/orders"
+      };
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
